@@ -1,0 +1,4 @@
+Build the best maze game for the make.fun bounty: a complete, original
+desktop-browser maze game, static files under game/, main.ts handing in
+game/ + screenshots/ + dossier.json. A maze you can see, a way out
+marked, a map that fills as you go, a run timed and counted.
